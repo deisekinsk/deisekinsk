@@ -65,9 +65,8 @@ Let's connect and talk about technology!
 
 ### 📊 GitHub Activity
 
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deisekinsk&show_icons=true&theme=dracula&hide_border=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deisekinsk&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Most used languages"/>
-</p>---
+[![](https://raw.githubusercontent.com/deisekinsk/deisekinsk/main/profile-summary-card-output/dracula/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![](https://raw.githubusercontent.com/deisekinsk/deisekinsk/main/profile-summary-card-output/dracula/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/deisekinsk/deisekinsk/main/profile-summary-card-output/dracula/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+[![](https://raw.githubusercontent.com/deisekinsk/deisekinsk/main/profile-summary-card-output/dracula/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/deisekinsk/deisekinsk/main/profile-summary-card-output/dracula/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 🎯 **Building solutions, connecting ideas, and growing through technology.**
