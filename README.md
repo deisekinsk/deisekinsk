@@ -24,7 +24,7 @@ I am a Black woman, a mother, and a lifelong learner. Curiosity, creativity, foc
 
 Let's connect and talk about technology!
 
-[LinkedIn](https://www.linkedin.com/in/deise-kinsk-profile) · [GitHub Projects](https://github.com/deisekinsk) · [Email](mailto\:kinsk@msn.com)
+[LinkedIn](https://www.linkedin.com/in/deise-kinsk-profile) · [GitHub Projects](https://github.com/deisekinsk) · [Email] kinsk@msn.com 
 
 ---
 
