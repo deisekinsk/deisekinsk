@@ -1,69 +1,73 @@
+# Hello World! ✌🏿🌍
 
-# `Hello World ✌🏿🌍`
+👩🏾‍💻 **Software Engineer | Java Backend Developer | IT Operations & Application Support**
 
-👩🏾‍💻 I am a technology professional with experience in tech education and multimedia production. I completed my degree in Systems Analysis and Development as well as a professional internship in December 2023. Currently seeking a position as a Software Engineer or Java Back-end Developer with a focus on remote work.
+I am a technology professional with 17 years of experience in corporate environments and 4 years of experience in software development, systems analysis, and IT operations.
 
-I can contribute to understanding architectures, transposing business concepts into operational logic and technology.
+My current focus is **Backend Development with Java and Spring Boot**, building REST APIs, integrating systems, and developing solutions that connect business requirements with technology.
 
-I am a mother of one, Black, from a peripheral community, and a lifelong academic. I would like to highlight a few of my personal skills such as curiosity, creativity, focus, and planning. I invite you to check out my full profile on linkedin: [Deise Kinsk Profile](https://www.linkedin.com/in/deise-kinsk-profile) 💡🧠 🚀
+I also bring experience in application support, L3 technical support, incident analysis, troubleshooting, process automation, and cloud environments, particularly AWS.
 
-How about we have a professional tech conversation?  <a href="https://www.buymeacoffee.com/deisekinsk" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="31" width="105"></a>
+### 💡 What I bring to technology
 
-I have the potential to make a meaningful impact!🎯 #remoteFirst
+- **Backend Development:** Java, Spring Boot, Node.js, and REST APIs.
+- **Systems Integration:** API development, integrations, and business logic.
+- **IT Operations:** Application support, L3 troubleshooting, incident analysis, and maintenance.
+- **Cloud & Tools:** AWS, SQL, PostgreSQL, Git, GitHub, and Docker.
+- **Ways of Working:** Agile, Scrum, Kanban, collaboration, and continuous learning.
 
-### . Recent Certificates:
- - Google Project Management Professional Certificate - Google (5/6 courses), Dec 2024
- - Java Development Bootcamp - Instituto Matera, Apr 2025
- - Master Class Welcome To The AI age - FIAP, Out 2024
- - Cultural Exchange - England/London, Jun 2024
- - Vonlutary Mentorship, ICMC, Apr 2024
- - English B2 Upper Intermediate [EF SET Certificate](https://www.efset.org/cert/zbokjq) , Jan 2024 
- - AWS SkillBuilder: AWS Cloud Practitioner Essentials -Amazon Web Services (AWS), Jan 2024
- - Getting to Know Java Collections - DIO, Jan 2024
- - AWS Course: AWS Compute Services Overview - Amazon Web Services (AWS), Oct 2023
- - Programaria Data Sprint: Expanding Frontiers - PrograMaria, Aug 2023
- - Learning Java Syntax - DIO, Mar 2023
- - Loop Structures and Arrays in Java - DIO, Mar 2023
- - Introduction to Modern Software Development - DIO, Mar 2023
+My background combines Technology, Multimedia Production, and Education, including a Master's degree in Technological Education from UFMG. This multidisciplinary experience helps me understand different perspectives, translate business needs into technical solutions, and communicate with diverse teams.
 
-#### . Technologies
-<img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain-wordmark.svg" width="40" height="40"/>  <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="40" height="40"/>    <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg" width="40" height="40"/> <img loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40"/> 
-          
-                    
-#### . Contacts
-<div>
-<a href="https://www.linkedin.com/in/deise-kinsk-profile" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>  
- <a href = "mailto:kinsk@msn.com"><img loading="lazy" src="https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" target="_blank"></a>
- <a href="https://instagram.com/design_dascoisas/" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
+I am a Black woman, a mother, and a lifelong learner. Curiosity, creativity, focus, and planning are important parts of how I approach challenges.
 
-#### . Status Languages
-<div>
-<a href="https://github.com/seu-usuário-aqui">
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deisekinsk&layout=compact&langs_count=7&theme=dracula"/>
-</div>
+🚀 **Currently open to remote opportunities** in Software Engineering, Java Backend Development, and IT Operations, with companies hiring professionals based in Brazil.
 
+Let's connect and talk about technology!
 
+[LinkedIn](https://www.linkedin.com/in/deise-kinsk-profile) · [GitHub Projects](https://github.com/deisekinsk) · [Email](mailto\:kinsk@msn.com)
 
-<!--
-**deisekinsk/deisekinsk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-MELHORAR 
-<div>
-<a href="https://github.com/seu-usuário-aqui">
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deisekinsk&layout=compact&langs_count=7&theme=dracula"/>
-<img loading="lazy" height="180em" src="https://github-readme-stats.vercel.app/api?username=deisekinsk&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-</div>
+### 🛠️ Tech Stack
 
+### 📚 Certifications & Professional Development
 
-Here are some ideas to get you started:
+- Java Development Bootcamp — Instituto Matera (2025)
+- Google Project Management Professional Certificate — 5 of 6 courses completed (2024)
+- AWS Cloud Practitioner Essentials — Amazon Web Services (2024)
+- AWS Compute Services Overview — Amazon Web Services (2023)
+- Master Class: Welcome to the AI Age — FIAP (2024)
+- Programaria Data Sprint: Expanding Horizons — PrograMaria (2023)
+- Java Programming — DIO (2023)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Portuguese (Native) · English (Advanced — C1 self-assessed; EF SET B2) · French (Basic)
+
+**Backend & Programming**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" height="40" alt="Java"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" height="40" alt="Spring Boot"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original-wordmark.svg" height="40" alt="Node.js"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" height="40" alt="Python"/>
+</p>
+
+**Databases, Cloud & Tools**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="40" alt="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40" alt="MySQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original-wordmark.svg" height="40" alt="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" height="40" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original-wordmark.svg" height="40" alt="GitHub"/>
+</p>
+
+### 📊 GitHub Activity
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deisekinsk&show_icons=true&theme=dracula&hide_border=true" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deisekinsk&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Most used languages"/>
+</p>---
+
+🎯 **Building solutions, connecting ideas, and growing through technology.**
