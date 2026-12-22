@@ -76,14 +76,18 @@ My professional journey combines technology, digital education, software develop
 ### 1. Professional Experience by Category
 
 The following chart summarizes the duration of my main technology-related professional categories.
-
-```mermaid
-xychart-beta
-    title "Professional Experience by Category"
-    x-axis ["Digital Projects", "Corporate IT", "Digital Literacy"]
-    y-axis "Years" 0 --> 15
-    bar [10.5, 3.8, 1.1]
-```
+<p align="center">
+  <img
+    src="./profile-summary-card-output/Professional%20Experience%20by%20Category.png"
+    alt="Professional Experience by Category"
+    width="400"
+    height="auto"
+  />
+</p>
+Como editar:
+- width="900": largura em pixels.
+- height="auto": mantém a proporção original da imagem.
+Você pode trocar 900 por 700, 800, 1000 etc. Recomendo começar com 900 para o README do GitHub.
 
 | Professional Category | Experience | Period / Context |
 |---|---:|---|
@@ -97,27 +101,14 @@ xychart-beta
 
 My experience covers different areas of the technology lifecycle, from digital platform implementation to software development and production support.
 
-```mermaid
-flowchart TD
-    A["Technology Career"] --> B["Digital Technology"]
-    A --> C["Software Engineering"]
-    A --> D["IT Operations"]
-
-    B --> B1["E-learning & Moodle"]
-    B --> B2["Digital Platforms"]
-    B --> B3["Technology Education"]
-    B --> B4["Digital Project Management"]
-
-    C --> C1["Java & Spring Boot"]
-    C --> C2["Node.js & JavaScript"]
-    C --> C3["REST APIs & Integrations"]
-    C --> C4["Systems Analysis"]
-
-    D --> D1["Application Support"]
-    D --> D2["Incident Management"]
-    D --> D3["Production Support"]
-    D --> D4["Monitoring & Troubleshooting"]
-```
+<p align="center">
+  <img
+    src="./profile-summary-card-output/Technology%20Career%20Experience%20Framework-2026-12-22-191942.png"
+    alt="Technology Career Experience Framework"
+    width="900"
+    height="auto"
+  />
+</p>
 
 | Subcategory | Relevant Experience | Duration |
 |---|---|---:|
@@ -154,24 +145,14 @@ flowchart TD
 
 #### Professional Timeline
 
-```mermaid
-timeline
-    title Professional Journey in Technology
-    2005-2006 : Digital Literacy
-              : UFMG Telecenters
-    2009 : Computer Education
-    2011-2021 : Digital Technology Projects
-              : E-learning and Consulting
-              : Moodle and Digital Platforms
-    2014-2016 : TCE-MG
-              : Educational Technology
-    2022-2023 : Livelo
-              : IT Operations and Application Support
-    2024-2025 : Zenvia
-              : Software and Operations Development
-    2025-2026 : CI&T
-              : Systems Analysis and IT Infrastructure
-```
+<p align="center">
+  <img
+    src="./profile-summary-card-output/Technology%20Career%20Experience%20Framework-2026-12-22-192015.png"
+    alt="Technology Career Experience Framework"
+    width="900"
+    height="auto"
+  />
+</p>
 
 **Professional Summary**
 
