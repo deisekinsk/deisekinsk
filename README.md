@@ -101,15 +101,6 @@ Você pode trocar 900 por 700, 800, 1000 etc. Recomendo começar com 900 para o 
 
 My experience covers different areas of the technology lifecycle, from digital platform implementation to software development and production support.
 
-<p align="center">
-  <img
-    src="./profile-summary-card-output/Technology%20Career%20Experience%20Framework-2026-12-22-191942.png"
-    alt="Technology Career Experience Framework"
-    width="900"
-    height="auto"
-  />
-</p>
-
 | Subcategory | Relevant Experience | Duration |
 |---|---|---:|
 | E-learning & Digital Education | Moodle, LMS implementation, virtual learning environments | 10+ years of related activities across roles |
