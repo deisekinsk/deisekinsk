@@ -83,11 +83,6 @@ The following chart summarizes the duration of my main technology-related profes
     width="400"
     height="auto"
   />
-</p>
-Como editar:
-- width="900": largura em pixels.
-- height="auto": mantém a proporção original da imagem.
-Você pode trocar 900 por 700, 800, 1000 etc. Recomendo começar com 900 para o README do GitHub.
 
 | Professional Category | Experience | Period / Context |
 |---|---:|---|
